@@ -30,7 +30,7 @@ export default function PopularMoviesTravels() {
         img: Johnwick,
         rating: 4,
       },
-      // extra (show when expanded)
+      
       {
         id: 4,
         title: "Parasite",

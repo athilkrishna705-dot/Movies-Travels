@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom"; // ✅ Import navigate
+import { useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 
@@ -13,7 +13,7 @@ export default function TravelBooking() {
     const [selectedFlight, setSelectedFlight] = useState<any>(null);
     const [cardDetails, setCardDetails] = useState({ number: "", expiry: "", cvv: "", name: "" });
 
-    // ✅ Navigate hook (CRITICAL!)
+    // Navigate hook
     const navigate = useNavigate();
 
     // Get flight data
@@ -50,7 +50,7 @@ export default function TravelBooking() {
             {/* PROGRESS BAR + BACK BUTTON */}
             <div className="max-w-7xl mx-auto px-6 pt-8">
                 
-                {/* ✅ FIXED BACK BUTTON - Uses proper React Router */}
+                {/* FIXED BACK BUTTON - Uses proper React Router */}
                 <div className="flex items-center justify-between mb-6">
                     <button
                         onClick={() => navigate('/travels')} // ✅ Proper route!

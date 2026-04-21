@@ -5,7 +5,7 @@ import Poster from "../Img-icons/SPIDER-MAN_ NO WAY HOME.jpg";
 import spidermanBg from "../Img-icons/Spider bg.png";
 import { useNavigate } from "react-router-dom";
 
-// ✅ FIXED: Proper image imports (instead of C:/ path)
+
 import tomHolland from "../Img-icons/Tom holland.jpg";
 import zendaya from "../Img-icons/Zendaya.jpg";
 import andrew from "../Img-icons/Andrew Garfield.jpg";
@@ -13,7 +13,6 @@ import tobey from "../Img-icons/Tobey Maguire.jpg";
 import jacob from "../Img-icons/Jacob Batalon.jpg";
 import willem from "../Img-icons/Willem Dafoe.jpg";
 
-// ✅ FIXED: Cast Data
 const castData = [
     { name: "Tom Holland", role: "Peter Parker", img: tomHolland },
     { name: "Zendaya", role: "Michelle Jones", img: zendaya },
@@ -96,7 +95,7 @@ export default function MovieDetails() {
                 </div>
             </section>
 
-            {/* === CAST SECTION (FIXED IMAGES) === */}
+            {/* === CAST SECTION === */}
             <section className="max-w-7xl mx-auto px-6 py-12 bg-linear-to-b from-black to-green-900/10">
                 <h2 className="text-3xl font-bold mb-8">Cast</h2>
 
@@ -136,7 +135,7 @@ export default function MovieDetails() {
                 </div>
             </section>
 
-            {/* === DATE SECTION (FIXED BUTTONS) === */}
+            {/* === DATE SECTION  === */}
             <section className="max-w-7xl mx-auto px-6 py-8">
                 <h2 className="text-2xl font-semibold mb-6">Date</h2>
 
@@ -197,7 +196,7 @@ export default function MovieDetails() {
                 )}
             </section>
 
-            {/* === 6. SEAT SELECTION (Same as Before) === */}
+            {/* === 6. SEAT SELECTION === */}
             {showSeats && (
                 <section className="max-w-7xl mx-auto px-6 pb-16">
                     <h2 className="text-3xl font-semibold mb-8">Seat Selection</h2>
@@ -258,7 +257,7 @@ export default function MovieDetails() {
                     </div>
                 </section>
             )}
-            {/* ✅ PAYMENT SUCCESS MODAL */}
+            {/* PAYMENT SUCCESS MODAL */}
             {paymentSuccess && (
                 <div className="fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center z-50">
 

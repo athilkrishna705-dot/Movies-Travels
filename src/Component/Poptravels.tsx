@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom"; // ✅ Import if using buttons
+import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 
 const travelRoutes = [
@@ -61,7 +61,7 @@ const travelRoutes = [
 
 export default function PopularTravel() {
   const [expanded, setExpanded] = useState(false);
-  const navigate = useNavigate(); // ✅ Initialize navigate
+  const navigate = useNavigate();
   
   const visibleRoutes = expanded ? travelRoutes : travelRoutes.slice(0, 3);
 
